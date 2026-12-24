@@ -1,0 +1,115 @@
+# Fixed delivery composition. No user overlay or live reload is admitted.
+- insert:
+    - id: no-workspace-preset-root
+      name: dsh-plugin-no-workspace/preset-root
+    - id: no-workspace
+      name: dsh-plugin-no-workspace
+      config:
+        dshHome: !!js dshHomePath()
+        webChatOnly: true
+- id: agent-presets
+  inject: [noWorkspacePresetRoot]
+  config:
+    default: no-workspace-chat
+    roots:
+      - path: !!js ctx.noWorkspacePresetRoot.path
+        trust: system
+    includeShippedRoot: false
+    includeUserRoot: false
+- id: typert-gateway
+  config:
+    webChatOnly: true
+- id: session-controller
+  config:
+    nativeOpen: false
+    webChatOnly: true
+- id: settings-controller
+  config:
+    nativeOpen: false
+- id: tools
+  config:
+    mode: native
+- id: subprocess
+  disabled: true
+- id: sandbox
+  disabled: true
+- id: sandbox-policy
+  disabled: true
+- id: bash-sandbox
+  disabled: true
+- id: pwsh-sandbox
+  disabled: true
+- id: shell-env
+  disabled: true
+- id: permission
+  disabled: true
+- id: fs-sandbox
+  disabled: true
+- id: subagent
+  disabled: true
+- id: subagent-spawn-in-process
+  disabled: true
+- id: subagent-fork-in-process
+  disabled: true
+- id: code-runtime
+  disabled: true
+- id: cordis-host-runner
+  disabled: true
+- id: cordis-client-runner
+  disabled: true
+- id: plugin-package-inventory-deepseek
+  disabled: true
+- id: directory-picker
+  disabled: true
+- id: file-reference-local
+  disabled: true
+- id: web-fetch-http
+  disabled: true
+- id: jobs
+  disabled: true
+- id: llm-pi-ai
+  disabled: true
+- id: skill-filesystem
+  disabled: true
+- id: ui-cordis
+  disabled: true
+- id: ui-subagent
+  disabled: true
+- id: ui-settings-plugin-inventory
+  disabled: true
+- id: ui-settings-plugins
+  disabled: true
+- id: ui-agent-preset
+  disabled: true
+- id: ui-permission
+  disabled: true
+- id: ui-skill
+  disabled: true
+- id: ui-reference
+  disabled: true
+- id: ui-jobs
+  disabled: true
+- id: ui-goal
+  disabled: true
+- id: ui-plan
+  disabled: true
+- id: ui-user-questions
+  disabled: true
+- id: ui-message-feedback
+  disabled: true
+- id: ui-workflow-run
+  disabled: true
+- id: ui-deliverables
+  disabled: true
+- id: ui-approval
+  disabled: true
+- id: client-hmr
+  disabled: true
+- id: session-telemetry-otel
+  disabled: true
+- id: command-feedback
+  disabled: true
+- id: session-log-download
+  disabled: true
+- id: subagent-model-selection-settings
+  disabled: true

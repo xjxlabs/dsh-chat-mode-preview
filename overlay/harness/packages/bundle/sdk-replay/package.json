@@ -1,0 +1,16 @@
+{
+  "name": "@deepseek-ai/dsh-sdk-replay",
+  "version": "0.1.2-rc.1",
+  "description": "Opt-in runtime dependencies for recorded SDK replay profiles",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": { "access": "public" },
+  "exports": { "./package.json": "./package.json", "./cordis.patch.yml": "./cordis.patch.yml" },
+  "files": ["cordis.patch.yml"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "dependencies": {
+    "@deepseek-ai/dsh-llm-replay": "workspace:^",
+    "@deepseek-ai/dsh-subagent-dsh-sdk": "workspace:^",
+    "@deepseek-ai/dsh-tool-pwsh-persistent": "workspace:^"
+  }
+}

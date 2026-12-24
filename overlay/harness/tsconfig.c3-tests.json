@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.c2-tests.json",
+  "references": [
+    { "path": "./packages/session/session-persistence-jsonl" },
+    { "path": "./packages/core/agent-loop" }
+  ],
+  "include": [
+    "packages/core/session/tests/preparation-capture.spec.ts",
+    "packages/core/agent-loop/tests/creation-handoff.spec.ts",
+    "packages/core/agent-loop/tests/creation-handoff-boundaries.spec.ts",
+    "packages/core/agent-loop/tests/creation-handoff-recovery.diagnostic.ts"
+  ]
+}

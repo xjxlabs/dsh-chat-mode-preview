@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "incremental": false,
+    "noEmit": true,
+    "rewriteRelativeImportExtensions": false,
+    "declaration": false,
+    "declarationMap": false,
+    "rootDir": "."
+  },
+  "references": [
+    { "path": "./packages/session/session-persistence-jsonl" },
+    { "path": "./packages/core/agent-loop" }
+  ],
+  "include": [
+    "packages/session/session-persistence-jsonl/tests/creation-serialization.spec.ts",
+    "packages/core/agent-loop/tests/creation-publish-failure.spec.ts",
+    "packages/core/agent-loop/tests/creation-serialization-recovery.diagnostic.ts"
+  ]
+}

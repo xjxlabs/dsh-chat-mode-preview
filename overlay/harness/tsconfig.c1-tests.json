@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.c3-tests.json",
+  "references": [
+    { "path": "./packages/session/session-persistence-jsonl" },
+    { "path": "./packages/core/agent-loop" },
+    { "path": "./vendor/loader" }
+  ],
+  "include": [
+    "packages/core/agent-loop/tests/creation-verify-lifecycle.spec.ts",
+    "packages/core/agent-loop/tests/creation-verify-commit.spec.ts"
+  ]
+}

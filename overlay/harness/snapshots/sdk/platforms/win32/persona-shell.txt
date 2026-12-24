@@ -1,0 +1,1 @@
+Your PowerShell tool runs under a file sandbox — a `[sandbox: file access denied …]` result is policy, not a command bug.
